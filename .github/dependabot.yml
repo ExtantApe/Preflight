@@ -1,0 +1,31 @@
+# Dependabot checks once a month and opens at most one grouped pull request
+# per ecosystem: one for Gradle dependencies and plugins, one for GitHub Actions.
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 3
+    labels:
+      - "dependencies"
+    ignore:
+      # The Paper API is pinned by hand, after testing on each supported
+      # Minecraft version, so Dependabot leaves it alone.
+      - dependency-name: "io.papermc.paper:paper-api"
+    groups:
+      # Every Gradle update in one PR, Kotlin and Gradle plugins included.
+      gradle:
+        patterns:
+          - "*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 3
+    labels:
+      - "dependencies"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
