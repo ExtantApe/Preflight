@@ -18,6 +18,10 @@ Built-in tests check that every installed plugin enabled and that every plugin j
 
 Download `Preflight-0.3.1.jar` from [Releases](https://github.com/ExtantApe/Preflight/releases), put it in your server's `plugins/` folder and restart. Paper 26.1 or newer and Java 25 are required.
 
+## Commands
+
+`/preflight` and `/preflight status` show the phase (`TESTING`, `OPEN` or `LOCKED`), how many tests passed and each failed test with its message. `/preflight unlock` lifts a lockdown so players can log in. All of them need `preflight.admin`, which operators have by default.
+
 ## Build
 
 Requires Java 25. The Gradle wrapper is included.
