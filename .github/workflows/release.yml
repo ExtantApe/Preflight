@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      # K1056 (D454): refuse the tag before anything builds when the README lacks the basics.
+      - name: Check the README basics
+        run: bash scripts/readme-check.sh
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
