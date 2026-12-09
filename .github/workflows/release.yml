@@ -17,15 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # K1056 (D454): refuse the tag before anything builds when the README lacks the basics.
       - name: Check the README basics
         run: bash scripts/readme-check.sh
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "25"
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Check the tag matches the build version
         run: |
           version=$(sed -n 's/^ *version = "\(.*\)"$/\1/p' build.gradle.kts)
