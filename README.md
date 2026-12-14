@@ -134,4 +134,4 @@ Unit tests run with `./gradlew build`. The live scenarios in `test/live/run.mjs`
 
 ## License
 
-[MIT](LICENSE)
+GPL 3.0 only (GPL-3.0-only). Copyright (C) 2026 EXTANT APE. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Releases before this change were MIT and stay MIT.

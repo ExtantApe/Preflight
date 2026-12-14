@@ -20,7 +20,7 @@ tasks.named<Jar>("jar") {
     val runtimeClasspath = configurations.named("runtimeClasspath")
     dependsOn(runtimeClasspath)
     from(runtimeClasspath.map { files -> files.map { zipTree(it) } }) {
-        exclude("META-INF/MANIFEST.MF", "LICENSE")
+        exclude("META-INF/MANIFEST.MF", "LICENSE", "NOTICE")
     }
     duplicatesStrategy = DuplicatesStrategy.FAIL
 }
