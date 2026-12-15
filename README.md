@@ -134,4 +134,14 @@ Unit tests run with `./gradlew build`. The live scenarios in `test/live/run.mjs`
 
 ## License
 
-[MIT](LICENSE)
+GPL 3.0 only (GPL-3.0-only). Copyright (C) 2026 EXTANT APE. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Releases before this change were MIT and stay MIT.
+
+### What this means for you
+
+A plain summary, not the license itself. The LICENSE file is what counts.
+
+- **Players and server owners:** use it for anything, free, including on a public or paid server. Running it for other people doesn't mean you have to share anything.
+- **If you change it for yourself:** go ahead. Changes you keep to yourself stay yours.
+- **If you share or sell a copy, changed or not:** give everyone who gets it the full source code under GPL 3.0, and keep the copyright and license notices.
+- **If you build it into your own plugin and share that:** your whole plugin has to be GPL 3.0 too.
+- **Businesses:** you can use it freely, but you can't ship a closed version.
