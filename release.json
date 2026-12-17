@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "name": "plugin",
+      "version": {
+        "kind": "regex",
+        "file": "build.gradle.kts",
+        "pattern": "(?m)^\\s*version\\s*=\\s*\"(\\d+\\.\\d+\\.\\d+)\"\\s*$"
+      },
+      "tagFormat": "v{version}"
+    }
+  ]
+}
